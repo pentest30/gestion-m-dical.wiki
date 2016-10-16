@@ -6,6 +6,8 @@
 
 ### **2. Utilisation:**
 - Remplir les information de votre cabinet médical par la.
-![cabinet](http://www.hostingpics.net/viewer.php?id=309492infocabinet.png)
+
 - ajouter un nouveau patient par la .
 ![new patient](http://www.hostingpics.net/viewer.php?id=857688newpatient.png)
+- Pour entrer aux détails  de chaque patient et ajouter des consultation et differents examens il faux aller a la liste des patients -> double clique sur le patient voulu.
+![](https://github.com/pentest30/gestion-m-dical/blob/master/GC/Images/detail%20dossier%20medical.png)
