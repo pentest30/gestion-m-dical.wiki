@@ -4,7 +4,7 @@
  * ReportViewer engine  (il faut télécharger reportviewer 64 bit pour win 64 bit)[Télechargement](https://www.microsoft.com/fr-fr/download/details.aspx?id=35747).
  * Sql compact engine (il faut télécharger sqlce 64 bit pour win 64 bit). [Téléchargement](https://www.microsoft.com/fr-fr/download/details.aspx?id=17876).
 
-**### 2.fonctionnalités:**
+### ** 2.fonctionnalités:**
 * gestion des patiens. 
 * gestion des consultaions. 
 * gestion des rendez-vous. 
