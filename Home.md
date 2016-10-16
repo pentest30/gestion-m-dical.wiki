@@ -11,6 +11,7 @@
 * examens para-cliniques + impression des bilans biologiques. 
 * traitement + impression des ordonnances + une liste de 4500 de medicaments. 
 * examen d'audition + impression des rapports.
+
 ### **3. Utilisation:**
 - Remplir les information de votre cabinet médical par la.
 ![](https://github.com/pentest30/gestion-m-dical/blob/master/GC/Images/info%20cabinet.png)
