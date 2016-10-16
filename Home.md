@@ -7,4 +7,4 @@
 ### **2. Utilisation:**
 - Remplir les information de votre cabinet médical par la.
 ![cabinet](http://www.hostingpics.net/viewer.php?id=309492infocabinet.png).
- - ajouter un nouveau patient par la . ![new patient](http://www.hostingpics.net/viewer.php?id=857688newpatient.png)
+- ajouter un nouveau patient par la . ![new patient](http://www.hostingpics.net/viewer.php?id=857688newpatient.png)
