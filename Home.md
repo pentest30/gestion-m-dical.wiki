@@ -7,11 +7,16 @@
 ### **2. Utilisation:**
 - Remplir les information de votre cabinet médical par la.
 ![](https://github.com/pentest30/gestion-m-dical/blob/master/GC/Images/info%20cabinet.png)
+
 - ajouter un nouveau patient par la .
 ![](https://github.com/pentest30/gestion-m-dical/blob/master/GC/Images/new%20patient.png)
+
 - Pour entrer aux détails  de chaque patient et ajouter des consultations et les differents examens il faux aller a la liste des patients 
 -> double clique sur le patient voulu.
 -> ou séléctionner le patient et cliquer sur (dossier médical ).
+
 ![](https://github.com/pentest30/gestion-m-dical/blob/master/GC/Images/detail%20dossier%20medical.png).
+
 * pour ajouter une consultation clique su le boutton -> Nouveau .
+
 ![](https://github.com/pentest30/gestion-m-dical/blob/master/GC/Images/nouvelle%20consultation.png) 
