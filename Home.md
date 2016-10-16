@@ -5,3 +5,4 @@
  * Sql compact engine (il faut télécharger sqlce 64 bit pour win 64 bit). [Téléchargement](https://www.microsoft.com/fr-fr/download/details.aspx?id=17876).
 
 ### **2. Utilisation:**
+- Remplir les information de votre cabinet médical.
