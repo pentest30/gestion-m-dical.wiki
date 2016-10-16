@@ -3,8 +3,15 @@
  * Dot.net 4.0 pour ceux qui ont windows 7  ou windows 7 SP1 uniquement  [Télechargement](https://www.microsoft.com/en-us/download/details.aspx?id=17718).
  * ReportViewer engine  (il faut télécharger reportviewer 64 bit pour win 64 bit)[Télechargement](https://www.microsoft.com/fr-fr/download/details.aspx?id=35747).
  * Sql compact engine (il faut télécharger sqlce 64 bit pour win 64 bit). [Téléchargement](https://www.microsoft.com/fr-fr/download/details.aspx?id=17876).
-
-### **2. Utilisation:**
+**### 2.fonctionnalités:**
+* gestion des patiens. 
+* gestion des consultaions. 
+* gestion des rendez-vous. 
+* examens cliniques . 
+* examens para-cliniques + impression des bilans biologiques. 
+* traitement + impression des ordonnances + une liste de 4500 de medicaments. 
+* examen d'audition + impression des rapports.
+### **3. Utilisation:**
 - Remplir les information de votre cabinet médical par la.
 ![](https://github.com/pentest30/gestion-m-dical/blob/master/GC/Images/info%20cabinet.png)
 
