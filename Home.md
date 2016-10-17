@@ -31,6 +31,6 @@
 * pour ajouter une consultation clique su le boutton -> Nouveau .
 
 ![](https://github.com/pentest30/gestion-m-dical/blob/master/GC/Images/nouvelle%20consultation.png) 
-![](https://github.com/pentest30/gestion-m-dical/blob/master/GC/Images/arret.png)
+![](https://github.com/pentest30/gestion-m-dical/blob/master/GC/Images/ordonance.png)
 ![](https://github.com/pentest30/gestion-m-dical/blob/master/GC/Images/arret.png)
 ![](https://github.com/pentest30/gestion-m-dical/blob/master/GC/Images/ordonance.png)
