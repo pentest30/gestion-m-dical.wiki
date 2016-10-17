@@ -12,7 +12,7 @@
 * gestion des rendez-vous. 
 * examens cliniques . 
 * examens para-cliniques + impression des bilans biologiques. 
-* traitement + impression des ordonnances + une liste de 4500 de medicaments. 
+* traitement + impression des ordonnances + une liste de plus de 4500 medicaments. 
 
 
 ### **3. Utilisation:**
