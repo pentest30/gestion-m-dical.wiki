@@ -4,7 +4,7 @@
  * ReportViewer engine  (il faut télécharger reportviewer 64 bit pour win 64 bit)[Télechargement](https://www.microsoft.com/fr-fr/download/details.aspx?id=35747).
  * Sql compact engine (il faut télécharger sqlce 64 bit pour win 64 bit). [Téléchargement](https://www.microsoft.com/fr-fr/download/details.aspx?id=17876).
  * Vous pouvez télécharcger une version d'évaluation (cette version n'est pas encore stable) (Max 5 patients).
-[par ici ](https://github.com/pentest30/gestion-m-dical/releases/tag/g-m.v1.0)
+[par ici](https://github.com/pentest30/gestion-m-dical/releases/tag/g-m-g.v1.0)
 
 ###2.fonctionnalités:
 * gestion des patiens. 
