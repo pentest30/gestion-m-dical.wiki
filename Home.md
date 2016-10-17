@@ -4,7 +4,7 @@
  * ReportViewer engine  (il faut télécharger reportviewer 64 bit pour win 64 bit)[Télechargement](https://www.microsoft.com/fr-fr/download/details.aspx?id=35747).
  * Sql compact engine (il faut télécharger sqlce 64 bit pour win 64 bit). [Téléchargement](https://www.microsoft.com/fr-fr/download/details.aspx?id=17876).
  * Vous pouvez télécharcger une version d'évaluation (cette version n'est pas encore stable) (Max 5 patients).
-[par ici](https://github.com/pentest30/gestion-m-dical/releases/tag/g-m-g.v1.0)
+[par ici](https://github-cloud.s3.amazonaws.com/releases/71061862/d992c54e-9480-11e6-8cf6-b107bac3b76b.msi?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAISTNZFOVBIJMK3TQ%2F20161017%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20161017T160336Z&X-Amz-Expires=300&X-Amz-Signature=af5e5d3452f9408d770c575bdec563ea0cfbff1bfe7cc888d6bb36c382ab73ae&X-Amz-SignedHeaders=host&actor_id=7375933&response-content-disposition=attachment%3B%20filename%3DSetupGestionMedical.msi&response-content-type=application%2Foctet-stream)
 
 ###2.fonctionnalités:
 * gestion des patiens. 
