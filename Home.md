@@ -9,7 +9,7 @@
 ###2.fonctionnalités:
 * gestion des patiens. 
 * gestion des consultaions. 
-* gestion des rendez-vous. 
+* gestion des rendez-vous (cette option est disponible dans la version commerciale). 
 * examens cliniques . 
 * examens para-cliniques + impression des bilans biologiques. 
 * traitement + impression des ordonnances + une liste de plus de 4500 medicaments. 
