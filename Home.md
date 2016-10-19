@@ -4,8 +4,7 @@
  * ReportViewer engine  (il faut télécharger reportviewer 64 bit pour win 64 bit)[Télechargement](https://www.microsoft.com/fr-fr/download/details.aspx?id=35747).
  * Sql compact engine (il faut télécharger sqlce 64 bit pour win 64 bit). [Téléchargement](https://www.microsoft.com/fr-fr/download/details.aspx?id=17876).
  * Vous pouvez télécharcger une version d'évaluation (cette version n'est pas encore stable) (Max 5 patients).
-[par ici](https://github-cloud.s3.amazonaws.com/releases/71061862/07d8e01c-955a-11e6-80dd-35dab729fc2d.msi?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAISTNZFOVBIJMK3TQ%2F20161018%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20161018T161602Z&X-Amz-Expires=300&X-Amz-Signature=b132119b6290fb4b5ad91ced4cdecea28e7d95b68f52e7fea0ab55812e64e5b4&X-Amz-SignedHeaders=host&actor_id=7375933&response-content-disposition=attachment%3B%20filename%3DSetupGestionMedical.msi&response-content-type=application%2Foctet-stream)
-
+[par ici](https://github-cloud.s3.amazonaws.com/releases/71061862/07d8e01c-955a-11e6-80dd-35dab729fc2d.msi?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAISTNZFOVBIJMK3TQ%2F20161019%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20161019T095206Z&X-Amz-Expires=300&X-Amz-Signature=46f566ee10e7977bb4ac73d39b169c3da7930579a30f5323a6fdc0469b9d4918&X-Amz-SignedHeaders=host&actor_id=7375933&response-content-disposition=attachment%3B%20filename%3DSetupGestionMedical.msi&response-content-type=application%2Foctet-stream)
 ###2.fonctionnalités:
 * gestion des patiens. 
 * gestion des consultaions. 
